@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Barcode Scanner Gun",
+    "slug": "barcode-scanner-gun",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "scannergun",
+    "splash": {
+      "backgroundColor": "#0A0A0A",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.scannergun",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Esta app necesita la cámara para escanear códigos de barras."
+      }
+    },
+    "android": {
+      "package": "com.example.scannergun",
+      "permissions": ["CAMERA", "VIBRATE"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permitir a $(PRODUCT_NAME) acceder a la cámara para escanear códigos de barras."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
